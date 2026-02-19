@@ -1,0 +1,9 @@
+
+{
+  "name": "Niass Club - Expérience Adulte Premium",
+  "description": "Page d'accueil exclusive pour Niass Club à Yaoundé et Douala, proposant un abonnement unique à vie pour 2000 FCFA.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
